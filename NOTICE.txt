@@ -1,0 +1,2 @@
+Backpack models and textures: "Backpacks!" 1.3.5 by Eclipse Studios, https://modrinth.com/datapack/vanilla-backpacks , Apache License 2.0.
+Changed: only the backpack models and textures were kept, all other files were removed.
